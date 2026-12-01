@@ -16,6 +16,6 @@ Hi, I'm Ayush Kumar, a Computer Science undergraduate focused on mastering Data 
 ![](https://github-profile-trophy.vercel.app/?username=ayush-debug-fix&theme=radical&no-frame=false&no-bg=true&margin-w=4)
 
 ---
-[![](https://komarev.com/ghpvc/?username=ayush-debug-fix&icon=0&color=0)](https://visitcount.itsvg.in)
+
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
